@@ -13,8 +13,7 @@ RUN apt update \
     && git clone https://github.com/volatilityfoundation/volatility3.git \
     && cd volatility3 \
 		&& git checkout tags/v2.28.0 \
-    && pip3 install -r requirements.txt --break-system-packages \
-    && echo 'export PATH=/opt/volatility3:$PATH' >> ~/.bashrc \
+    && pip3 install . --break-system-packages \
     && apt purge -y git \
     && apt autoremove -y
 
